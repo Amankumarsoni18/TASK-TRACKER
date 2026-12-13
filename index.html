@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="eyebrow">STUDENT PRODUCTIVITY</p>
+      <h1>My To-Do List</h1>
+      <p class="subtitle">Keep track of the things you need to get done.</p>
+    </header>
+
+    <form id="task-form" class="task-form">
+      <input id="task-input" type="text" placeholder="Add a task..." autocomplete="off" required>
+      <button type="submit">Add task</button>
+    </form>
+
+    <section class="list-section">
+      <div class="list-heading">
+        <h2>My tasks</h2>
+        <span id="task-count">0 tasks</span>
+      </div>
+      <ul id="task-list" aria-live="polite"></ul>
+      <p id="empty-message" class="empty-message">No tasks yet. Add your first task above.</p>
+    </section>
+    <footer>Simple Student To-Do List</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 48px 18px;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f3f6fb;
+  color: #172033;
+}
+.app {
+  width: 100%;
+  max-width: 620px;
+  margin: 0 auto;
+  padding: 34px;
+  background: #fff;
+  border: 1px solid #e5eaf2;
+  border-radius: 18px;
+  box-shadow: 0 14px 40px rgba(28, 48, 80, .08);
+}
+.eyebrow {
+  margin: 0 0 10px;
+  color: #5274bd;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+h1 { margin: 0; font-size: 32px; }
+.subtitle { margin: 10px 0 26px; color: #68748a; line-height: 1.5; }
+.task-form { display: flex; gap: 10px; }
+.task-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px 15px;
+  border: 1px solid #d8dfeb;
+  border-radius: 9px;
+  font-size: 15px;
+  outline: none;
+}
+.task-form input:focus { border-color: #5274bd; box-shadow: 0 0 0 3px #eaf0ff; }
+button {
+  border: 0;
+  border-radius: 9px;
+  padding: 0 18px;
+  background: #315db8;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+button:hover { background: #244b9d; }
+.list-section { margin-top: 32px; }
+.list-heading { display: flex; justify-content: space-between; align-items: center; }
+h2 { margin: 0; font-size: 18px; }
+#task-count { color: #7b8799; font-size: 13px; }
+ul { list-style: none; padding: 0; margin: 14px 0 0; }
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 2px;
+  border-bottom: 1px solid #edf0f5;
+}
+.task-item input { width: 17px; height: 17px; accent-color: #315db8; }
+.task-text { flex: 1; overflow-wrap: anywhere; }
+.task-item.completed .task-text { color: #929baa; text-decoration: line-through; }
+.delete-button {
+  padding: 8px 11px;
+  color: #b33b45;
+  background: #fff0f1;
+  font-size: 12px;
+}
+.delete-button:hover { background: #ffe1e3; }
+.empty-message { color: #8792a4; text-align: center; padding: 22px 0; font-size: 14px; }
+footer { margin-top: 30px; color: #a0a9b7; text-align: center; font-size: 12px; }
+@media (max-width: 520px) {
+  body { padding: 20px 12px; }
+  .app { padding: 24px 18px; }
+  h1 { font-size: 27px; }
+  .task-form { flex-direction: column; }
+  .task-form button { min-height: 46px; }
+}
